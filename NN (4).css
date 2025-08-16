@@ -1,0 +1,14 @@
+.ecs-media-video-controls{
+  bottom:0;
+  height:100%;
+  position:absolute;
+  width:100%;
+}
+
+[dir=ltr] .ecs-media-video-controls{
+  left:0;
+}
+
+[dir=rtl] .ecs-media-video-controls{
+  right:0;
+}
